@@ -32,15 +32,6 @@ Working with **Express.js, Node.js, and Flask (Python)**.
 
 ---
 
-## 📊 GitHub Stats  
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pravallika-nunna&show_icons=true&theme=dracula&hide_border=false&count_private=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=pravallika-nunna&layout=compact&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
-
----
-
 ## 🏆 GitHub Trophies  
 
 <div align="center">
