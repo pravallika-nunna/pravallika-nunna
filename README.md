@@ -1,57 +1,24 @@
-# 👋 Hey there! I'm Pravallika Nunna
+<img src="./assets/header.svg" width="100%" alt="Pravallika Nunna. Backend dev, security-minded, always looking up." />
 
-**Backend developer with a love for security.** I build APIs and data-driven apps with Node.js, Express and Flask, and I've been branching out into machine learning and cloud AI.
+Hey there! 👋 I build backends with **Node.js, Express and Flask**, I'm curious about how systems get broken into and kept safe, and I'll happily talk about space for hours.
 
-- 🔐 Curious about security, especially authentication and access control
-- ☕ Currently sharpening my Java with a [study tracker I made](https://github.com/pravallika-nunna/java-mastery-desk)
-- 🔭 Astrophile, always up for a conversation about space
+### 🛰️ Missions
 
-[LinkedIn](https://www.linkedin.com/in/pravallika-nunna-15a539255/) · [Email](mailto:pravallikaseshasai@gmail.com)
-
----
-
-## 🚀 Featured projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Document Q&A on AWS Bedrock](https://github.com/pravallika-nunna/aws-bedrock-building-intelligent-doc-query)** | Chat app that answers questions from a set of PDF spec sheets, using retrieval over a Bedrock knowledge base | Python, Streamlit, Aurora PostgreSQL, Terraform |
-| **[Brain Tumor Detector](https://github.com/pravallika-nunna/Brain-Tumor-Detector)** | Classifies MRI scans as tumor or no tumor, with 91.9% validation accuracy on a small public dataset | Python, TensorFlow, MobileNetV2 |
-| **[Hire-Wire](https://github.com/pravallika-nunna/Hire-Wire)** | Job portal with separate recruiter and job seeker dashboards and JWT login. Built with a teammate | MongoDB, Express, React, Node.js |
-| **[Portfolio Manager](https://github.com/pravallika-nunna/portfolio-manager-v1)** | Investment tracker for holdings, dividends and performance. Team project where I worked on the React interface | React, Spring Boot, MySQL |
-
----
-
-## 🛠 Languages and tools
-
-**Backend and data**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" title="Node.js" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" title="Python" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" alt="MySQL" title="MySQL" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="36" alt="MongoDB" title="MongoDB" />&nbsp;
+<p align="center">
+  <a href="https://github.com/pravallika-nunna/aws-bedrock-building-intelligent-doc-query"><img src="./assets/project-bedrock.svg" width="410" alt="Document Chat: ask questions about PDF spec sheets, answered from an AWS Bedrock knowledge base. Bedrock, Aurora, Terraform." /></a>
+  <a href="https://github.com/pravallika-nunna/Brain-Tumor-Detector"><img src="./assets/project-brain.svg" width="410" alt="Brain Tumor Detector: classifies MRI scans as tumor or no tumor, with 91.9% validation accuracy on a small dataset. TensorFlow, MobileNetV2." /></a>
+  <a href="https://github.com/pravallika-nunna/Hire-Wire"><img src="./assets/project-hirewire.svg" width="410" alt="Hire-Wire: job portal with separate recruiter and job seeker dashboards, built with a teammate. MongoDB, Express, React, Node.js." /></a>
+  <a href="https://github.com/pravallika-nunna/portfolio-manager-v1"><img src="./assets/project-portfolio.svg" width="410" alt="Portfolio Manager: tracks holdings, dividends and performance. Team project, worked on the React interface. React, Spring Boot, MySQL." /></a>
 </p>
 
-Also Express.js and Flask
+### ✨ My night sky
 
-**Frontend**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="JavaScript" title="JavaScript" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React" title="React" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="HTML5" title="HTML5" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="CSS3" title="CSS3" />&nbsp;
+<p align="center">
+  <img src="./assets/sky-server.svg" width="272" alt="Server skills: Node.js, Express, MongoDB, Python, Flask, MySQL" />
+  <img src="./assets/sky-browser.svg" width="272" alt="Browser skills: React, JavaScript, HTML, CSS" />
+  <img src="./assets/sky-cloud.svg" width="272" alt="Cloud and machine learning skills: AWS Bedrock, Terraform, Streamlit, TensorFlow" />
 </p>
 
-**Machine learning and cloud**
+### 📡 Open a channel
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="36" alt="TensorFlow" title="TensorFlow" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="36" alt="Terraform" title="Terraform" />&nbsp;
-</p>
-
-Also AWS Bedrock and Streamlit
-
----
-
-📬 Let's connect and create something awesome together!
+[LinkedIn](https://www.linkedin.com/in/pravallika-nunna-15a539255/) · [pravallikaseshasai@gmail.com](mailto:pravallikaseshasai@gmail.com)
