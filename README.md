@@ -54,22 +54,4 @@ Also AWS Bedrock and Streamlit
 
 ---
 
-## 🔥 Consistency
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=pravallika-nunna&hide_border=true&theme=dark" />
-    <img src="https://streak-stats.demolab.com?user=pravallika-nunna&hide_border=true&theme=default" alt="Pravallika's current and longest GitHub contribution streaks" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pravallika-nunna&radius=16&area=true&hide_border=true&theme=react" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=pravallika-nunna&radius=16&area=true&hide_border=true&theme=minimal" alt="Pravallika's recent GitHub contribution activity" />
-  </picture>
-</div>
-
----
-
 📬 Let's connect and create something awesome together!
